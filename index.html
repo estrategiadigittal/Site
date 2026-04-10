@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Método Loba — Descubra seu arquétipo. Mude tudo.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZWSPEPQVHV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZWSPEPQVHV');
+</script>
+<!-- Spline Viewer Script -->
+<script type="module" src="https://unpkg.com/@splinetool/viewer@1.0.94/build/spline-viewer.js"></script>
+
+<style>
+:root{--preto:#0a0805;--fundo:#0e0c09;--fundo2:#141109;--ouro:#c9a84c;--ouro-claro:#e8c97a;--osso:#f0ead8;--osso-muted:#a89e86;--borda:rgba(201,168,76,0.15);--borda-forte:rgba(201,168,76,0.35);--serif:'Cormorant Garamond',Georgia,serif;--sans:'DM Sans',sans-serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fundo);color:var(--osso);font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.7;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");opacity:.03;pointer-events:none;z-index:999}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.1}
+.display{font-family:var(--serif);font-size:clamp(3.2rem,9vw,8rem);font-weight:300;line-height:1.0;letter-spacing:-.02em}
+.display em{font-style:italic;color:var(--ouro)}
+.headline{font-family:var(--serif);font-size:clamp(2rem,5vw,3.8rem);font-weight:300;line-height:1.15}
+.headline em{font-style:italic;color:var(--ouro)}
+.label{font-family:var(--sans);font-size:.68rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--ouro)}
+.container{max-width:1100px;margin:0 auto;padding:0 clamp(1.5rem,5vw,4rem); position:relative; z-index:10;}
+.container-narrow{max-width:720px;margin:0 auto;padding:0 clamp(1.5rem,5vw,4rem); position:relative; z-index:10;}
+.ouro-line{display:block;width:50px;height:1px;background:var(--ouro);margin:0 auto 2rem}
+.ouro-line-left{display:block;width:40px;height:1px;background:var(--ouro);margin:0 0 1.5rem}
+.btn-cta{display:inline-block;background:var(--ouro);color:var(--preto);font-family:var(--sans);font-size:.82rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;padding:1.15rem 3.2rem;border:none;cursor:pointer;transition:background .25s,letter-spacing .25s;position:relative;z-index:20;}
+.btn-cta:hover{background:var(--ouro-claro);letter-spacing:.24em}
+.btn-ghost{display:inline-block;border:1px solid var(--borda-forte);color:var(--ouro);font-family:var(--sans);font-size:.78rem;font-weight:400;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;padding:.9rem 2.5rem;transition:border-color .3s,background .3s}
+.btn-ghost:hover{border-color:var(--ouro);background:rgba(201,168,76,.05)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+.fu{animation:fadeUp .9s ease both}
+.fu2{animation:fadeUp .9s .18s ease both}
+.fu3{animation:fadeUp .9s .36s ease both}
+.fu4{animation:fadeUp .9s .54s ease both}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .75s ease,transform .75s ease}
+.reveal.on{opacity:1;transform:none}
+.rd1{transition-delay:.08s}.rd2{transition-delay:.16s}.rd3{transition-delay:.24s}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.4rem clamp(1.5rem,5vw,4rem);display:flex;justify-content:space-between;align-items:center;background:rgba(14,12,9,.9);backdrop-filter:blur(24px);border-bottom:1px solid var(--borda)}
+.nav-logo{font-family:var(--serif);font-size:1.15rem;font-style:italic;color:var(--ouro);text-decoration:none}
+.nav-pill{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--ouro);text-decoration:none;border:1px solid var(--borda-forte);padding:.55rem 1.3rem;transition:border-color .3s,background .3s}
+.nav-pill:hover{border-color:var(--ouro);background:rgba(201,168,76,.06)}
+
+/* HERO */
+#hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:clamp(6rem,12vw,10rem) 0 4rem;position:relative;overflow:hidden}
+#hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--ouro),transparent);opacity:.25; z-index:10;}
+.hero-kicker{margin-bottom:1.8rem}
+.hero-title{margin-bottom:1.8rem; mix-blend-mode: exclusion;}
+.hero-lead{max-width:520px;margin-bottom:3rem;font-size:clamp(1rem,2vw,1.12rem);color:var(--osso-muted);line-height:1.85; position:relative; z-index:10; background: rgba(14,12,9,0.3); border-radius: 8px; padding: 10px; backdrop-filter: blur(2px);}
+.hero-lead strong{color:var(--osso);font-weight:400}
+.hero-actions{display:flex;align-items:center;gap:2rem;flex-wrap:wrap;margin-bottom:5rem; position:relative; z-index:10;}
+.hero-preco{font-family:var(--serif);color:var(--osso-muted);font-size:.95rem; background: rgba(14,12,9,0.5); padding: 5px 15px; border-radius: 20px;}
+.hero-preco b{font-size:1.5rem;color:var(--ouro);font-weight:400;font-family:var(--serif)}
+
+/* Spline Container */
+.spline-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1; /* Fica atrás do conteúdo mas na frente do background puro */
+  opacity: 0.8; /* Suaviza o 3D para leitura ser agradável */
+}
+
+/* PROVA SOCIAL RÁPIDA */
+#social-proof{padding:2.5rem 0;border-bottom:1px solid var(--borda);background:var(--fundo2); position:relative; z-index:10;}
+.sp-inner{display:flex;align-items:center;justify-content:center;gap:3rem;flex-wrap:wrap}
+.sp-item{text-align:center}
+.sp-num{font-family:var(--serif);font-size:2.2rem;color:var(--ouro);font-weight:300;line-height:1}
+.sp-txt{font-size:.75rem;color:var(--osso-muted);letter-spacing:.08em;margin-top:.3rem}
+
+/* ARQUETIPOS */
+#arquetipos{padding:clamp(5rem,9vw,8rem) 0}
+.arq-intro{text-align:center;margin-bottom:4rem}
+.arq-intro p{color:var(--osso-muted);max-width:540px;margin:1.5rem auto 0;font-size:.97rem}
+
+/* GRID DOS ARQUÉTIPOS: Refatorado para a nova exigência - Primeira linha 4 itens */
+.arq-grid{display:grid;grid-template-columns:repeat(4, 1fr);gap:1px;background:var(--borda);border:1px solid var(--borda)}
+
+@media(max-width:1100px){
+  .arq-grid{grid-template-columns:repeat(2, 1fr);} /* Fallback para telas médias */
+}
+@media(max-width:600px){
+  .arq-grid{grid-template-columns:1fr;} /* Fallback para mobile */
+}
+
+.arq-card{background:var(--fundo);padding:2.2rem 1.8rem;position:relative;overflow:hidden;transition:background .3s}
+.arq-card:hover{background:var(--fundo2)}
+.arq-bg{position:absolute;bottom:.5rem;right:1rem;font-family:var(--serif);font-size:4.5rem;font-style:italic;color:var(--ouro);opacity:.025;pointer-events:none;transition:opacity .3s;line-height:1}
+.arq-card:hover .arq-bg{opacity:.055}
+.arq-nome{font-family:var(--serif);font-size:1.7rem;color:var(--ouro);font-weight:300;margin-bottom:.3rem}
+.arq-tag{font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--osso-muted);display:block;margin-bottom:1rem}
+.arq-desc{font-size:.88rem;color:var(--osso-muted);line-height:1.65;margin-bottom:1.2rem}
+.arq-pot{font-size:.78rem;color:var(--ouro);letter-spacing:.08em}
+.arq-pot span{color:var(--osso-muted)}
+</style>
+  <script type="module" crossorigin src="/assets/index-FvSqcG4U.js"></script>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">Método Loba</a>
+  <a href="#espera" class="nav-pill">Entrar na lista</a>
+</nav>
+
+<!-- HERO COM SPLINE (Googly Eyes Background) -->
+<section id="hero">
+  <div class="spline-wrapper">
+    <!-- Substituir a URL assim que a exportacao definitiva for fornecida -->
+    <spline-viewer url="https://prod.spline.design/5y3m4oD8WbB4XqXZ/scene.splinecode"></spline-viewer>
+  </div>
+  <div class="container">
+    <p class="label hero-kicker fu">Método Loba · Lançamento 17 de abril</p>
+    <div class="hero-title fu2">
+      <h1 class="display">Você não está<br>perdida.<br><em>Está no arquétipo<br>errado.</em></h1>
+    </div>
+    <p class="hero-lead fu3">Um teste muda tudo. Em 20 perguntas você descobre qual animal de poder dirige sua energia, por que certas estratégias nunca funcionam pra você, e <strong>o que fazer a partir de agora.</strong></p>
+    <div class="hero-actions fu4">
+      <a href="#espera" class="btn-cta">Quero ser avisada primeiro</a>
+      <div class="hero-preco">de <s style="opacity:.5">R$297</s> por <b>R$197</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROVA SOCIAL -->
+<section id="social-proof">
+  <div class="container">
+    <div class="sp-inner">
+      <div class="sp-item"><div class="sp-num">500+</div><div class="sp-txt">Mulheres formadas</div></div>
+      <div class="sp-item"><div class="sp-num">14</div><div class="sp-txt">Anos de estratégia digital</div></div>
+      <div class="sp-item"><div class="sp-num">27</div><div class="sp-txt">Aulas incluídas</div></div>
+      <div class="sp-item"><div class="sp-num">7</div><div class="sp-txt">Arquétipos animais</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ARQUETIPOS (Reordenado) -->
+<section id="arquetipos">
+  <div class="container">
+    <div class="arq-intro reveal on">
+      <span class="ouro-line"></span>
+      <span class="label" style="display:block;margin-bottom:1.5rem">Os 7 arquétipos</span>
+      <h2 class="headline">Qual animal de poder<br><em>vive em você?</em></h2>
+      <p>O teste descobre. O método ativa. Cada arquétipo tem uma frequência única de liderança, comunicação e venda.</p>
+    </div>
+    
+    <!-- GRID DE 4 COLUNAS NA PRIMEIRA LINHA -->
+    <div class="arq-grid reveal on">
+      <!-- 1. Loba -->
+      <div class="arq-card">
+        <div class="arq-bg">Loba</div>
+        <div class="arq-nome">A Loba</div>
+        <span class="arq-tag">Matilha · Missão · Território</span>
+        <p class="arq-desc">Não caça sozinha. Constrói comunidade, protege quem é seu, lidera por propósito coletivo.</p>
+        <div class="arq-pot"><span>Potência:</span> liderança, pertencimento, lealdade</div>
+      </div>
+      
+      <!-- 2. Cavalo -->
+      <div class="arq-card">
+        <div class="arq-bg">Cavalo</div>
+        <div class="arq-nome">O Cavalo</div>
+        <span class="arq-tag">Velocidade · Decisão · Liberdade</span>
+        <p class="arq-desc">Está sempre em movimento e faz todo mundo querer ir junto. Autoconfiança que arrasta antes de explicar.</p>
+        <div class="arq-pot"><span>Potência:</span> ação, inspiração, momentum</div>
+      </div>
+      
+      <!-- 3. Leopardo (Substituindo Pantera para seguir o pedido) -->
+      <div class="arq-card">
+        <div class="arq-bg">Leopardo</div>
+        <div class="arq-nome">O Leopardo</div>
+        <span class="arq-tag">Agilidade · Foco · Precisão</span>
+        <p class="arq-desc">Adapta-se a qualquer ambiente. Dá o bote certeiro na hora certa. Velocidade brutal nos negócios.</p>
+        <div class="arq-pot"><span>Potência:</span> foco, eficiência, alta conversão</div>
+      </div>
+      
+      <!-- 4. Águia -->
+      <div class="arq-card">
+        <div class="arq-bg">Águia</div>
+        <div class="arq-nome">A Águia</div>
+        <span class="arq-tag">Visão · Altitude · Pioneirismo</span>
+        <p class="arq-desc">Enxerga o que ninguém vê. Lidera de cima. Sua marca é referência antes de qualquer tendência chegar.</p>
+        <div class="arq-pot"><span>Potência:</span> autoridade, estratégia, clareza</div>
+      </div>
+
+      <!-- Restante (Raposa, Lontra, Golfinho) vai fluir para a linha de baixo -->
+      <div class="arq-card" style="grid-column: span 2;">
+        <div class="arq-bg">Raposa</div>
+        <div class="arq-nome">A Raposa</div>
+        <span class="arq-tag">Estratégia · Narrativa · Sedução</span>
+        <p class="arq-desc">Inteligência emocional afiada. Convence sem parecer que convenceu. Transforma qualquer situação em história.</p>
+        <div class="arq-pot"><span>Potência:</span> persuasão, storytelling, posicionamento</div>
+      </div>
+      
+      <div class="arq-card" style="grid-column: span 1;">
+        <div class="arq-bg">Lontra</div>
+        <div class="arq-nome">A Lontra</div>
+        <span class="arq-tag">Leveza · Conexão · Alegria</span>
+        <p class="arq-desc">Vende sem parecer que está vendendo. Cria comunidade quente. O lugar onde todo mundo quer ficar.</p>
+        <div class="arq-pot"><span>Potência:</span> confiança, entretenimento, encantamento</div>
+      </div>
+      
+      <div class="arq-card" style="grid-column: span 1;">
+        <div class="arq-bg">Golfinho</div>
+        <div class="arq-nome">O Golfinho</div>
+        <span class="arq-tag">Inteligência · Jogo · Inovação</span>
+        <p class="arq-desc">Resolve o impossível com elegância. Cria experiências que ninguém esquece. Brilha onde outros complicam.</p>
+        <div class="arq-pot"><span>Potência:</span> criatividade, leveza, resultado</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section id="oferta" style="padding-bottom:10rem;">
+  <div class="container">
+    <div class="reveal on" style="text-align:center">
+      <span class="ouro-line"></span>
+      <span class="label" style="display:block;margin-bottom:1.4rem">O que você leva</span>
+      <h2 class="headline">Tudo em um acesso.<br><em>Uma vez. Para sempre.</em></h2>
+    </div>
+    <a href="#espera" class="btn-cta" style="margin-top:2rem;">Entrar na lista de espera</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container" style="display:flex; justify-content:space-between; width:100%;">
+    <div class="f-marca" style="font-family:var(--serif);font-size:.83rem;font-style:italic;color:var(--ouro);opacity:.55">Método Loba</div>
+    <div class="f-legal" style="font-size:.72rem;color:var(--osso-muted);opacity:.45">© 2026 Estratégia Digital · CNPJ 13.716.641/0001-99 · metodoloba.online</div>
+  </div>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(e=>{e.forEach(el=>{if(el.isIntersecting){el.target.classList.add('on');obs.unobserve(el.target)}})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
